@@ -1,4 +1,4 @@
-* GET discounts/categories
-> _returns all categories_
-* GET discounts/:category
-> _returns every product in category_
+|Method|Route|Return|Description|
+|------|-----|------|-----------|
+|GET|discounts/categories|string[]|returns all categories|
+|GET|discounts/:category|Product[]|returns every product in category|

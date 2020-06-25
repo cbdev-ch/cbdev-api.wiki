@@ -1,4 +1,4 @@
-1. git clone --branch <branch> https://github.com/cbdev-ch/cbdev-api.git api.cbdev.ch
+1. git clone --branch BRANCHNAME https://github.com/cbdev-ch/cbdev-api.git api.cbdev.ch
 2. cd api.cbdev.ch/
 3. add .env file to the directory
 4. docker build -t cbdev-api .
